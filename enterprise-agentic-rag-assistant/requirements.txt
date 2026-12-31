@@ -1,0 +1,26 @@
+# Core Web & Validation
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.6
+python-dotenv==1.0.1
+python-multipart==0.0.20
+
+# Agentic AI & Orchestration (LangChain 0.3 / LangGraph 0.2 ecosystem)
+langchain-core==0.3.35
+langchain-community==0.3.17
+langchain-text-splitters==0.3.6
+langchain-groq==0.2.4
+langchain-google-genai==2.0.9
+langchain-huggingface==0.1.2
+langgraph==0.2.73
+
+# Local Vector Search & Embeddings
+faiss-cpu==1.10.0
+sentence-transformers==3.4.1
+
+# Document Processing
+pypdf==5.3.0
+
+# HTTP Client & Testing
+httpx==0.27.2
+pytest==8.3.4
